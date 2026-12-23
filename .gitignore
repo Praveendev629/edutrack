@@ -1,0 +1,7 @@
+node_modules/
+dist/
+edutrack.db
+edutrack.db-wal
+edutrack.db-shm
+.env
+.vercel

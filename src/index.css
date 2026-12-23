@@ -1,0 +1,118 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-main: #FFF8EA;
+  --bg-card: #FFFDF5;
+  --bg-card-alt: #F9F2DF;
+  --bg-sidebar: #064526;
+  --color-primary: #064526;
+  --color-secondary: #16834A;
+  --color-gold: #D9A52B;
+  --color-gold-hover: #C4921F;
+  --text-main: #242424;
+  --text-muted: #5C645E;
+  --border-subtle: #EAE2CC;
+}
+
+.dark {
+  --bg-main: #0D1A13;
+  --bg-card: #13251B;
+  --bg-card-alt: #1A3124;
+  --bg-sidebar: #042E19;
+  --color-primary: #064526;
+  --color-secondary: #1D9B59;
+  --color-gold: #D9A52B;
+  --color-gold-hover: #E5B53E;
+  --text-main: #F7F2E4;
+  --text-muted: #A7B8AE;
+  --border-subtle: #243F30;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, .font-display {
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+}
+
+.card-surface {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  box-shadow: 0 2px 10px rgba(6, 69, 38, 0.05);
+}
+
+.btn-gold {
+  background: linear-gradient(180deg, #E2B13C 0%, #D9A52B 100%);
+  color: #1F1B12;
+  font-weight: 600;
+  transition: all 0.18s ease;
+}
+
+.btn-gold:hover {
+  background: linear-gradient(180deg, #D9A52B 0%, #C4921F 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(217, 165, 43, 0.28);
+}
+
+.btn-forest {
+  background-color: #064526;
+  color: #FFFFFF;
+  font-weight: 600;
+  transition: all 0.18s ease;
+}
+
+.btn-forest:hover {
+  background-color: #0A5B33;
+}
+
+@keyframes pageFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+    filter: blur(2px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+.page-enter {
+  animation: pageFadeIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Smooth left-to-right metallic gold line-crossing hover animation */
+.nav-line-hover {
+  position: relative;
+  overflow: hidden;
+}
+
+.nav-line-hover::after {
+  content: '';
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 4px;
+  height: 2px;
+  background: linear-gradient(90deg, #D9A52B 0%, #F3CF6A 100%);
+  border-radius: 999px;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.nav-line-hover:hover::after {
+  transform: scaleX(1);
+}

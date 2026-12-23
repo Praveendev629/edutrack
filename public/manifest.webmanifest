@@ -1,0 +1,25 @@
+{
+  "name": "EduTrack AI — Student Performance Tracking & Personalized Learning",
+  "short_name": "EduTrack AI",
+  "description": "Student Performance Tracking, Attendance Management, and AI Personalized Learning Support for SIET.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FFF8EA",
+  "theme_color": "#064526",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
